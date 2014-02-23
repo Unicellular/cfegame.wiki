@@ -2,6 +2,7 @@
 ### Attributes
 1. begin
 2. end
+3. field
 
 ### Relations
 1. Game has_one team1(Team)
@@ -11,3 +12,24 @@
 
 ## model Team
 ### Attributes
+1. life
+2. star
+
+### Relations
+1. Team has_many Players(User)
+
+## model Turn
+### Attributes
+1. field
+2. team1_life
+3. team2_life
+4. team1_star
+5. team2_star
+
+### Relations
+1. Turn has_many Turn_Players
+
+## model Turn_Player
+### Attributes
+1. hand
+2. 
