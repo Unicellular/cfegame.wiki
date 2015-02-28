@@ -8,6 +8,7 @@
 1. Game has_one team1(Team)
 2. Game has_one team2(Team)
 3. Game has_one winner(Team)
+4. Game has_many turn(Turn)
 
 ## model Team
 ### Attributes
@@ -19,11 +20,11 @@
 
 ## model Player
 ## Attributes
-
+1.　has_many Hand(Card)
 
 ***
 
-Gamelogs
+# Gamelogs
 ## model Turn
 ### Attributes
 1. field
