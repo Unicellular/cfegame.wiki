@@ -1,13 +1,11 @@
 ## model Game
 ### Attributes
-1. begin
-2. end
-3. field
+1. winner (could be space, :team1, :team2, :draw)
+2. field
 
 ### Relations
 1. Game has_one team1(Team)
 2. Game has_one team2(Team)
-3. Game has_one winner(Team)
 4. Game has_many turn(Turn)
 
 ## model Team
