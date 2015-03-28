@@ -1,24 +1,31 @@
 ## model Game
 ### Attributes
-1. winner (could be space, :team1, :team2, :draw)
+1. winner (could be space, :teamNO, :draw)
 2. field
+3. team_amount
+4. member_amount
+5. equal_member
 
 ### Relations
-1. Game has_one team1(Team)
-2. Game has_one team2(Team)
+1. Game has_many team(Team)
 4. Game has_many turn(Turn)
 
 ## model Team
 ### Attributes
 1. life
 2. star
+3. maximum
 
 ### Relations
-1. Team has_many Players(User)
+1. Team has_many player(Player)
 
 ## model Player
 ## Attributes
-1.　has_many Hand(Card)
+1. starhistory
+
+## Relation
+1. has_many card(Card)
+2. has_one role(Role)
 
 ***
 
