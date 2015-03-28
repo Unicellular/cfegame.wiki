@@ -23,6 +23,7 @@
 ## Attributes
 1. star_history
 2. shell
+3. hand_limit
 
 ## Relation
 1. has_many card(Card)
