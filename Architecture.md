@@ -21,7 +21,8 @@
 
 ## model Player
 ## Attributes
-1. starhistory
+1. star_history
+2. shell
 
 ## Relation
 1. has_many card(Card)
