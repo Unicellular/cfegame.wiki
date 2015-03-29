@@ -21,7 +21,11 @@
 
 ## model Player
 ## Attributes
-1. star_history
+1. metal_summoned
+2. wood_summoned
+3. water_summoned
+4. fire_summoned
+5. earth_summoned
 2. shell
 3. hand_limit
 
