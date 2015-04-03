@@ -32,6 +32,7 @@
 ## Relation
 1. has_many card(Card)
 2. has_one role(Role)
+3. belongs_to user(User)
 
 ***
 
