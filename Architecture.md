@@ -39,16 +39,9 @@
 # Gamelogs
 ## model Turn
 ### Attributes
-1. field
-2. team1_life
-3. team2_life
-4. team1_star
-5. team2_star
+
 
 ### Relations
-1. Turn has_many Turn_Players
+1. Turn has_many Event
 
-## model Turn_Player
-### Attributes
-1. hand
-2. 
+## model Event
