@@ -40,9 +40,12 @@
 ## model Turn
 ### Attributes
 
-
 ### Relations
 1. Turn has_many Event
 
 ## model Event
-1. content "[{cost: cards, target: player, effect:[]}]
+### Attributes
+1. effect (json string)
+### Relations
+1. has_many costs(Card)
+2. has_one target(Player)
