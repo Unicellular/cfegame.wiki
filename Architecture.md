@@ -45,3 +45,4 @@
 1. Turn has_many Event
 
 ## model Event
+1. content "[{cost: cards, target: player, effect:[]}]
