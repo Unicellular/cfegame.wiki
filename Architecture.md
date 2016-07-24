@@ -46,6 +46,7 @@
 ## model Event
 ### Attributes
 1. effect (json string)
+
 ### Relations
 1. has_many costs(Card)
 2. has_one target(Player)
