@@ -41,7 +41,8 @@
 ### Attributes
 
 ### Relations
-1. Turn has_many Event
+1. has_many Event
+2. belongs_to Game
 
 ## model Event
 ### Attributes
@@ -50,3 +51,4 @@
 ### Relations
 1. has_many costs(Card)
 2. has_one target(Player)
+3. belongs_to Turn
