@@ -1,0 +1,1 @@
+為了安全性升到5.2.8.1遇到 https://discuss.rubyonrails.org/t/cve-2022-32224-possible-rce-escalation-bug-with-serialized-columns-in-active-record/81017[CVE-2022-32224 with rails] 
